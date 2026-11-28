@@ -5,19 +5,19 @@
 
 ## HackerRank
 
-- Profile URL : https://www.hackerrank.com/profile/h2601010186
+- Profile URL: https://www.hackerrank.com/profile/h2601010186
 
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 
-- Skill test taken : Python (Basic)
+- Skill test taken: Python (Basic)
 
 - Certificate : [Pending] | [Certificate URL if earned]
 
 ## LeetCode
 
-- Profile URL : https://leetcode.com/u/Parth_Goel08
+- Profile URL: https://leetcode.com/u/Parth_Goel08
 
-- Easy attempted : 2 (Two Sum, Palindrome Number)
+- Easy attempted: 2 (Two Sum, Palindrome Number)
 
 - Easy solved : [update after attempting]
 
@@ -25,11 +25,11 @@
 
 ## freeCodeCamp
 
-- Profile URL : https://www.freecodecamp.org/parththeg
+- Profile URL: https://www.freecodecamp.org/parththeg
 
-- Current track : Responsive Web Design
+- Current track: Responsive Web Design
 
-- Steps completed : 25 / approx. 300 hours for full certification
+- Steps completed: 25 / approx. 300 hours for full certification
 
 ---
 
