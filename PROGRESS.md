@@ -1,6 +1,5 @@
 # Coding Platform Progress Tracker
 
-# Updated: [Today's Date]
 
 ---
 
